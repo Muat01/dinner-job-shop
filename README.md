@@ -6,10 +6,10 @@
 
 **Your dinner is a job shop.** The dishes are orders, the burners and oven are machines, and one pair of hands is the bottleneck. This project schedules a home kitchen with the methods used on a factory floor, so every dish reaches the table hot at the same minute.
 
-![Five dishes cooked one at a time, and optimised](docs/dinner-job-shop.gif)
+![Five dishes, one cook, everything ready at 19:00](docs/dinner-job-shop.gif)
 
 - **Use it tonight:** https://muat01.github.io/dinner-job-shop/ (works on a phone, in English · العربية · Bahasa Indonesia)
-- **Watch the video:** [docs/dinner-job-shop.mp4](docs/dinner-job-shop.mp4) (25 s)
+- **Watch the video with sound:** [docs/dinner-job-shop.mp4](docs/dinner-job-shop.mp4) (47 s). The soundtrack is the schedule: hands play the wood block, the burners play bass and hi-hat, the oven plays the chords. One dish at a time sounds lonely. The optimised plan sounds like a band.
 
 > The recipes hold typical home-cooking times. They are estimates, not measured data and not tested recipes. Cook meat, fish and eggs until they are safe, whatever the timer says.
 
@@ -100,7 +100,7 @@ python -m pytest             # 31 tests
 python experiments.py        # the full study, about a minute on 2 cores
 python summary.py            # every number quoted above -> results/summary.json
 python make_figures.py       # figures (uses the Inter font if installed)
-python make_video.py         # video and GIF (needs ffmpeg)
+python make_video.py         # video and GIF (needs ffmpeg and scipy)
 node web/parity.js           # browser engine against CP-SAT, about 20 minutes
 ```
 
