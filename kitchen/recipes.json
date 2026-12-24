@@ -1,0 +1,860 @@
+{
+ "roast_chicken": {
+  "name": {
+   "en": "Roast chicken",
+   "ar": "دجاج مشوي بالفرن",
+   "id": "Ayam panggang"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "season",
+    "dur": 10,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Season the chicken",
+     "ar": "تتبيل الدجاج",
+     "id": "Bumbui ayam"
+    }
+   },
+   {
+    "id": "roast",
+    "dur": 60,
+    "hands": 0,
+    "burner": 0,
+    "oven": 1,
+    "temp": 200,
+    "after": [
+     "season"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Roast",
+     "ar": "الشوي في الفرن",
+     "id": "Panggang"
+    }
+   },
+   {
+    "id": "rest",
+    "dur": 10,
+    "hands": 0,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "roast"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Rest before carving",
+     "ar": "إراحة الدجاج قبل التقطيع",
+     "id": "Diamkan sebelum dipotong"
+    }
+   }
+  ]
+ },
+ "spiced_rice": {
+  "name": {
+   "en": "Spiced rice",
+   "ar": "أرز بالبهارات",
+   "id": "Nasi berbumbu"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "prep",
+    "dur": 8,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Slice onion, rinse rice",
+     "ar": "تقطيع البصل وغسل الأرز",
+     "id": "Iris bawang, cuci beras"
+    }
+   },
+   {
+    "id": "fry",
+    "dur": 7,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "prep"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Fry onion and spices",
+     "ar": "قلي البصل والبهارات",
+     "id": "Tumis bawang dan bumbu"
+    }
+   },
+   {
+    "id": "simmer",
+    "dur": 18,
+    "hands": 0,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "fry"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Simmer, covered",
+     "ar": "الطهي على نار هادئة",
+     "id": "Masak dengan api kecil"
+    }
+   },
+   {
+    "id": "steam",
+    "dur": 10,
+    "hands": 0,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "simmer"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Steam off the heat",
+     "ar": "التبخير بعيدا عن النار",
+     "id": "Tanak tanpa api"
+    }
+   }
+  ]
+ },
+ "saltah": {
+  "name": {
+   "en": "Saltah (Yemeni stew)",
+   "ar": "سلتة يمنية",
+   "id": "Saltah (semur Yaman)"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "soak",
+    "dur": 2,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Soak the fenugreek",
+     "ar": "نقع الحلبة",
+     "id": "Rendam kelabat"
+    }
+   },
+   {
+    "id": "wait",
+    "dur": 30,
+    "hands": 0,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "soak"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Fenugreek soaks",
+     "ar": "الحلبة في الماء",
+     "id": "Kelabat direndam"
+    }
+   },
+   {
+    "id": "chop",
+    "dur": 8,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Chop the vegetables",
+     "ar": "تقطيع الخضار",
+     "id": "Potong sayuran"
+    }
+   },
+   {
+    "id": "brown",
+    "dur": 10,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "chop"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Brown the meat",
+     "ar": "تشويح اللحم",
+     "id": "Tumis daging"
+    }
+   },
+   {
+    "id": "simmer",
+    "dur": 40,
+    "hands": 0,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "brown"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Simmer the stew",
+     "ar": "طهي المرق على نار هادئة",
+     "id": "Rebus semur"
+    }
+   },
+   {
+    "id": "whip",
+    "dur": 5,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "wait"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Whip the fenugreek",
+     "ar": "خفق الحلبة",
+     "id": "Kocok kelabat"
+    }
+   },
+   {
+    "id": "finish",
+    "dur": 4,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "simmer",
+     "whip"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Top and bring to a bubble",
+     "ar": "إضافة الحلبة حتى الغليان",
+     "id": "Tambahkan kelabat, didihkan"
+    }
+   }
+  ]
+ },
+ "lentil_soup": {
+  "name": {
+   "en": "Lentil soup",
+   "ar": "شوربة عدس",
+   "id": "Sup lentil"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "chop",
+    "dur": 6,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Chop the vegetables",
+     "ar": "تقطيع الخضار",
+     "id": "Potong sayuran"
+    }
+   },
+   {
+    "id": "saute",
+    "dur": 5,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "chop"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Soften in oil",
+     "ar": "تذبيل الخضار بالزيت",
+     "id": "Tumis sayuran"
+    }
+   },
+   {
+    "id": "simmer",
+    "dur": 25,
+    "hands": 0,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "saute"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Simmer the lentils",
+     "ar": "طهي العدس",
+     "id": "Rebus lentil"
+    }
+   },
+   {
+    "id": "blend",
+    "dur": 4,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "simmer"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Blend and season",
+     "ar": "الخلط والتتبيل",
+     "id": "Blender dan bumbui"
+    }
+   }
+  ]
+ },
+ "satay": {
+  "name": {
+   "en": "Chicken satay",
+   "ar": "ساتيه دجاج",
+   "id": "Sate ayam"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "skewer",
+    "dur": 15,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Cut, marinate and skewer",
+     "ar": "تقطيع وتتبيل ونظم الأسياخ",
+     "id": "Potong, bumbui, tusuk"
+    }
+   },
+   {
+    "id": "marinate",
+    "dur": 20,
+    "hands": 0,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "skewer"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Marinate in the fridge",
+     "ar": "النقع في الثلاجة",
+     "id": "Marinasi di kulkas"
+    }
+   },
+   {
+    "id": "grill",
+    "dur": 12,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "marinate"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Grill on the pan",
+     "ar": "الشوي على المقلاة",
+     "id": "Bakar di wajan"
+    }
+   }
+  ]
+ },
+ "nasi_goreng": {
+  "name": {
+   "en": "Nasi goreng",
+   "ar": "ناسي غورينغ",
+   "id": "Nasi goreng"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "chop",
+    "dur": 7,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Chop aromatics",
+     "ar": "تقطيع البصل والثوم والفلفل",
+     "id": "Iris bumbu"
+    }
+   },
+   {
+    "id": "fry",
+    "dur": 9,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "chop"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Stir-fry the rice",
+     "ar": "تقليب الأرز على نار قوية",
+     "id": "Tumis nasi"
+    }
+   }
+  ]
+ },
+ "tempeh": {
+  "name": {
+   "en": "Fried tempeh",
+   "ar": "تمبيه مقلي",
+   "id": "Tempe goreng"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "slice",
+    "dur": 5,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Slice and season",
+     "ar": "التقطيع والتتبيل",
+     "id": "Iris dan bumbui"
+    }
+   },
+   {
+    "id": "soak",
+    "dur": 10,
+    "hands": 0,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "slice"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Soak up the seasoning",
+     "ar": "امتصاص التتبيلة",
+     "id": "Diamkan meresap"
+    }
+   },
+   {
+    "id": "fry",
+    "dur": 8,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "soak"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Fry until golden",
+     "ar": "القلي حتى يصبح ذهبيا",
+     "id": "Goreng sampai keemasan"
+    }
+   }
+  ]
+ },
+ "gado_gado": {
+  "name": {
+   "en": "Gado-gado",
+   "ar": "غادو غادو",
+   "id": "Gado-gado"
+  },
+  "hot": false,
+  "steps": [
+   {
+    "id": "boil",
+    "dur": 3,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Start vegetables and eggs",
+     "ar": "وضع الخضار والبيض للسلق",
+     "id": "Rebus sayur dan telur"
+    }
+   },
+   {
+    "id": "cook",
+    "dur": 12,
+    "hands": 0,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "boil"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Boil",
+     "ar": "السلق",
+     "id": "Rebus sampai matang"
+    }
+   },
+   {
+    "id": "sauce",
+    "dur": 8,
+    "hands": 1,
+    "burner": 1,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Cook the peanut sauce",
+     "ar": "طهي صلصة الفول السوداني",
+     "id": "Masak saus kacang"
+    }
+   },
+   {
+    "id": "plate",
+    "dur": 6,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "cook",
+     "sauce"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Peel, slice, assemble",
+     "ar": "التقشير والتقطيع والترتيب",
+     "id": "Kupas, potong, sajikan"
+    }
+   }
+  ]
+ },
+ "baked_fish": {
+  "name": {
+   "en": "Baked fish",
+   "ar": "سمك بالفرن",
+   "id": "Ikan panggang"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "prep",
+    "dur": 8,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Season the fish",
+     "ar": "تتبيل السمك",
+     "id": "Bumbui ikan"
+    }
+   },
+   {
+    "id": "bake",
+    "dur": 22,
+    "hands": 0,
+    "burner": 0,
+    "oven": 1,
+    "temp": 180,
+    "after": [
+     "prep"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Bake",
+     "ar": "الخبز في الفرن",
+     "id": "Panggang"
+    }
+   }
+  ]
+ },
+ "wedges": {
+  "name": {
+   "en": "Potato wedges",
+   "ar": "بطاطس ودجز",
+   "id": "Kentang wedges"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "cut",
+    "dur": 8,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Cut and oil",
+     "ar": "التقطيع والتزييت",
+     "id": "Potong dan beri minyak"
+    }
+   },
+   {
+    "id": "bake",
+    "dur": 35,
+    "hands": 0,
+    "burner": 0,
+    "oven": 1,
+    "temp": 200,
+    "after": [
+     "cut"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Bake",
+     "ar": "الخبز في الفرن",
+     "id": "Panggang"
+    }
+   }
+  ]
+ },
+ "flatbread": {
+  "name": {
+   "en": "Flatbread",
+   "ar": "خبز بيتي",
+   "id": "Roti pipih"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "knead",
+    "dur": 10,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Mix and knead",
+     "ar": "الخلط والعجن",
+     "id": "Campur dan uleni"
+    }
+   },
+   {
+    "id": "rise",
+    "dur": 45,
+    "hands": 0,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "knead"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Let it rise",
+     "ar": "تخمير العجين",
+     "id": "Diamkan mengembang"
+    }
+   },
+   {
+    "id": "shape",
+    "dur": 8,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "rise"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Shape",
+     "ar": "التشكيل",
+     "id": "Bentuk"
+    }
+   },
+   {
+    "id": "bake",
+    "dur": 10,
+    "hands": 0,
+    "burner": 0,
+    "oven": 1,
+    "temp": 230,
+    "after": [
+     "shape"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Bake",
+     "ar": "الخبز في الفرن",
+     "id": "Panggang"
+    }
+   }
+  ]
+ },
+ "bint_al_sahn": {
+  "name": {
+   "en": "Bint al-sahn (honey cake)",
+   "ar": "بنت الصحن",
+   "id": "Bint al-sahn (kue madu)"
+  },
+  "hot": true,
+  "steps": [
+   {
+    "id": "dough",
+    "dur": 15,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Make the dough",
+     "ar": "تحضير العجين",
+     "id": "Buat adonan"
+    }
+   },
+   {
+    "id": "rest",
+    "dur": 30,
+    "hands": 0,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "dough"
+    ],
+    "nowait": true,
+    "name": {
+     "en": "Rest the dough",
+     "ar": "إراحة العجين",
+     "id": "Istirahatkan adonan"
+    }
+   },
+   {
+    "id": "layer",
+    "dur": 12,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [
+     "rest"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Stretch and layer",
+     "ar": "فرد الطبقات",
+     "id": "Tipiskan dan susun"
+    }
+   },
+   {
+    "id": "bake",
+    "dur": 30,
+    "hands": 0,
+    "burner": 0,
+    "oven": 1,
+    "temp": 180,
+    "after": [
+     "layer"
+    ],
+    "nowait": false,
+    "name": {
+     "en": "Bake",
+     "ar": "الخبز في الفرن",
+     "id": "Panggang"
+    }
+   }
+  ]
+ },
+ "salad": {
+  "name": {
+   "en": "Green salad",
+   "ar": "سلطة خضراء",
+   "id": "Salad hijau"
+  },
+  "hot": false,
+  "steps": [
+   {
+    "id": "chop",
+    "dur": 10,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Wash and chop",
+     "ar": "الغسل والتقطيع",
+     "id": "Cuci dan potong"
+    }
+   }
+  ]
+ },
+ "sahawiq": {
+  "name": {
+   "en": "Sahawiq (chilli salsa)",
+   "ar": "سحاوق",
+   "id": "Sahawiq (sambal Yaman)"
+  },
+  "hot": false,
+  "steps": [
+   {
+    "id": "blend",
+    "dur": 8,
+    "hands": 1,
+    "burner": 0,
+    "oven": 0,
+    "temp": null,
+    "after": [],
+    "nowait": false,
+    "name": {
+     "en": "Blend tomato, chilli, herbs",
+     "ar": "خلط الطماطم والفلفل والأعشاب",
+     "id": "Blender tomat, cabai, herba"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "plans": 4714,
+ "same_window": 4674,
+ "same_window_and_cold": 4590,
+ "max_window_gap_min": 2,
+ "better_than_optimal": 0,
+ "rule_mismatches": 0
+}

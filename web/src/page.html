@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dinner Job Shop</title><meta name="description" content="Plan a home dinner like a factory: every step timed so all dishes are hot at once.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B100E'/%3E%3Crect x='5' y='7' width='14' height='5' rx='1.5' fill='%2322C98A'/%3E%3Crect x='11' y='14' width='12' height='5' rx='1.5' fill='%23E6B94A'/%3E%3Crect x='17' y='21' width='10' height='5' rx='1.5' fill='%236FA8FF'/%3E%3C/svg%3E">
+<style>/*FONTS*/
+/*STYLE*/</style></head><body><div class="wrap">
+<header><b>Dinner Job Shop</b><div><select id="lang" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="id">Bahasa Indonesia</option></select><button class="ghost" id="theme" aria-label="Light or dark theme">◐</button></div></header>
+<main><div class="hero"><div><h1 data-t="title"></h1><p data-t="lead"></p></div>
+<div class="clock"><span class="l" data-t="start"></span><br><span class="num big" id="startat"></span><label><span data-t="serve"></span><input type="time" id="serve"></label></div></div>
+<section><h2 data-t="menu"></h2><p class="sub" data-t="menuS"></p><div class="chips" id="chips"></div>
+<div class="set" id="set"><div><span data-t="cooks"></span><button class="step" data-k="cooks" data-v="-1" aria-label="fewer cooks">−</button><span class="num" id="v-cooks"></span><button class="step" data-k="cooks" data-v="1" aria-label="more cooks">+</button></div>
+<div><span data-t="burners"></span><button class="step" data-k="burners" data-v="-1" aria-label="fewer burners">−</button><span class="num" id="v-burners"></span><button class="step" data-k="burners" data-v="1" aria-label="more burners">+</button></div>
+<div><span data-t="shelves"></span><button class="step" data-k="shelves" data-v="-1" aria-label="fewer shelves">−</button><span class="num" id="v-shelves"></span><button class="step" data-k="shelves" data-v="1" aria-label="more shelves">+</button></div></div></section>
+<section><h2 data-t="cmp"></h2><p class="sub" data-t="cmpS"></p><div class="cmp" id="cmp"></div></section>
+<section><h2 data-t="chart"></h2><p class="sub" data-t="chartS"></p><div class="gwrap" id="g"></div><div class="legend" id="leg"></div></section>
+<section><h2 data-t="steps"></h2><p class="sub" data-t="stepsS"></p><div class="row" style="margin-bottom:16px"><button class="pri" id="go" data-t="cook"></button><button class="ghost" id="demo" data-t="demo"></button><button class="ghost" id="share" data-t="share"></button></div><table><tbody id="steps"></tbody></table></section></main>
+<footer><p data-t="note"></p><p><span data-t="how"></span> <a href="https://github.com/Muat01/dinner-job-shop">github.com/Muat01/dinner-job-shop</a></p></footer></div>
+<div id="tip" hidden></div>
+<div id="cook" hidden role="dialog" aria-modal="true"><div class="in"><div class="top"><button class="ghost" id="late" data-t="late"></button><button class="ghost" id="close" data-t="close"></button></div>
+<div class="num left" id="left"></div><div class="sub" data-t="left"></div><h2 data-t="now"></h2><div class="now" id="now"></div><div class="next"><h2 data-t="next"></h2><ul id="nx"></ul></div></div></div>
+<script>/*DATA*/
+/*ENGINE*/
+/*APP*/</script></body></html>
